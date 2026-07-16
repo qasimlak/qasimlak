@@ -35,12 +35,7 @@ Half my commits are fixes for the commit before it.
 ### Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=qasimlak&show_icons=true&theme=tokyonight&hide_border=true&title_color=b366ff&icon_color=b366ff&text_color=e0d6ff&bg_color=0d0221" width="48%"/>
-  <img src="https://streak-stats.demolab.com/?user=qasimlak&theme=tokyonight&hide_border=true&background=0d0221&ring=b366ff&fire=b366ff&currStreakLabel=b366ff" width="48%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=qasimlak&layout=compact&theme=tokyonight&hide_border=true&title_color=b366ff&text_color=e0d6ff&bg_color=0d0221" width="48%"/>
+  <img src="https://streak-stats.demolab.com/?user=qasimlak&theme=tokyonight&hide_border=true&background=0d0221&ring=b366ff&fire=b366ff&currStreakLabel=b366ff" width="60%"/>
 </p>
 
 <p align="center">
