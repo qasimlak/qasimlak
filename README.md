@@ -11,7 +11,7 @@
 
 ## About Me
 
-BSIT student. My code and I have a "it works, don't ask why" relationship.
+CS student. My code and I have a "it works, don't ask why" relationship.
 
 Half my commits are fixes for the commit before it.
 
